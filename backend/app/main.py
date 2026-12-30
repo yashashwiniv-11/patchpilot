@@ -132,3 +132,7 @@ def get_run_detail(run_id: int, db: Session = Depends(get_db)):
         raise HTTPException(status_code=404, detail="Run not found")
     logs = db.query(AgentLog).filter(AgentLog.run_id == run_id).order_by(AgentLog.id.asc()).all()
     return {"run": run, "logs": logs}
+
+@app.get("/")
+def read_root():
+    return {"status": "ok", "service": "PatchPilot API"}
