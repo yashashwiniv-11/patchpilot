@@ -1,1 +1,21 @@
+﻿# Environment & secrets
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+backend/venv/
+
+# Local SQLite database
+*.db
+backend/patchpilot.db
+
+# Node / Frontend (for later)
 node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+.vscode/
